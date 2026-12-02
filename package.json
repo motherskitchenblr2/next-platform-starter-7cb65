@@ -19,7 +19,7 @@
         "unique-names-generator": "^4.7.1"
     },
     "devDependencies": {
-        "@tailwindcss/postcss": "^4.0.15",
+        "@tailwindcss/postcss": "^4.3.5",
         "eslint": "8.57.1",
         "eslint-config-next": "15.4.6",
         "postcss": "^8.4.36",
